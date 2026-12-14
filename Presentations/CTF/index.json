@@ -512,6 +512,7 @@
                         "dojo.pwn.college",
                         "letsdefend",
                         "blueteamlabs.online",
+                        "cyberdefenders",
                         "crackmes.one",
                         "ozint.eu",
                         "ctf.challenge-osint.fr",
@@ -519,10 +520,18 @@
                         "cryptozombies.io",
                         "nodeguardians.io",
                         "gandalf.lakera.ai",
-                        "sourcing.games"
+                        "sourcing.games",
+                        "overthewire",
+                        "cisco networking academy (netacad) ?"
                     ]
                 }
-            ]
+            ],
+            "icon alt": "",
+            "image alt": "",
+            "code": "",
+            "code lang": "",
+            "notes": []
         }
-    ]
+    ],
+    "default icon alt": ""
 }
